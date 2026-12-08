@@ -4,7 +4,9 @@ This folder holds the static website for INVINCIBLE / FindSomething. It is plain
 
 | Page | URL | Use |
 |------|-----|-----|
-| `index.html` | `https://invincible0918.com/` | Home page / Marketing URL |
+| `index.html` | `https://invincible0918.com/` | Studio home page (company intro + game list) |
+| `findsomething.html` | `https://invincible0918.com/findsomething.html` | FindSomething page / Marketing URL |
+| `courtyard.html` | `https://invincible0918.com/courtyard.html` | Courtyard Pup (working title, in development) |
 | `privacy.html` | `https://invincible0918.com/privacy.html` | Privacy Policy URL (App Store Connect, Google Play Console) |
 | `support.html` | `https://invincible0918.com/support.html` | Support URL (App Store Connect) |
 | `terms.html` | `https://invincible0918.com/terms.html` | Terms of Use / EULA |
@@ -48,5 +50,5 @@ GitHub Pages is hosted outside mainland China, so no ICP filing is required. If 
 - App Store Connect: set **Privacy Policy URL** = `/privacy.html` and **Support URL** = `/support.html`.
 - Google Play Console: set **Privacy policy** = `/privacy.html` and the developer **Website** = `https://invincible0918.com`.
 - Fill in `app-ads.txt` with the lines from the LevelPlay dashboard. Google Play needs the developer website to match the domain that hosts `app-ads.txt`.
-- When the store listings are live, update the store buttons in `index.html` and remove `disabled`.
+- When the store listings are live, update the store buttons in `findsomething.html` and remove `disabled`.
 - If you add ad networks, SDKs or in-app purchases, update the third-party table in `privacy.html` and the effective date.

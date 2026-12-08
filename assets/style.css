@@ -48,10 +48,16 @@ header {
 
 .brand img { width: 36px; height: 36px; border-radius: 8px; }
 
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 16px;
+}
+
 nav a {
-  margin-left: 16px;
   color: var(--muted);
   text-decoration: none;
+  white-space: nowrap;
 }
 
 nav a:hover, nav a[aria-current="page"] { color: var(--accent); }
@@ -98,6 +104,70 @@ nav a:hover, nav a[aria-current="page"] { color: var(--accent); }
   padding-bottom: 40px;
 }
 
+.section-title { text-align: center; margin: 8px 0 20px; }
+
+.about {
+  max-width: 680px;
+  margin: 0 auto 40px;
+  color: var(--muted);
+  text-align: center;
+}
+
+.games {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding-bottom: 48px;
+}
+
+.game-card {
+  display: block;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  overflow: hidden;
+  color: var(--text);
+  text-decoration: none;
+  transition: border-color .2s, transform .2s;
+}
+
+.game-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+
+.game-card .thumb {
+  height: 180px;
+  background: #2f261e center / cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.game-card .thumb img { width: 120px; height: 120px; border-radius: 26px; }
+.game-card .body { padding: 16px 20px 20px; }
+.game-card h3 { margin: 0 0 6px; }
+.game-card p { margin: 0; color: var(--muted); }
+
+.badge {
+  display: inline-block;
+  font-size: .8rem;
+  padding: 2px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--accent);
+  color: var(--accent);
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
+.cover {
+  width: 100%;
+  border-radius: 16px;
+  margin-top: 32px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .5);
+}
+
+.prose { max-width: 720px; margin: 0 auto; padding-bottom: 40px; }
+.prose h2 { color: var(--accent); font-size: 1.25rem; margin-top: 32px; }
+.prose p { color: var(--muted); }
+
 .card {
   background: var(--panel);
   border: 1px solid var(--border);
@@ -126,3 +196,5 @@ footer {
 }
 
 footer a { color: var(--muted); margin: 0 8px; }
+
+.hero img.large { width: 260px; height: 260px; border-radius: 56px; }
