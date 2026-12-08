@@ -20,6 +20,12 @@ python -m http.server 8000
 
 ## Deploy (GitHub Pages, free HTTPS, no ICP filing needed)
 
+Currently deployed from the repository [invincible0918/website](https://github.com/invincible0918/website) (branch `main`, root), with the custom domain `invincible0918.com` already set.
+
+To update the site, copy this folder's contents into that repository and push. **Do not push it with Git LFS**: this repo tracks `*.png` with LFS, and GitHub Pages serves LFS pointer files instead of images. The website repository's `.gitattributes` turns LFS off.
+
+First-time setup (already done):
+
 1. Create a public GitHub repository (for example `invincible0918/website`) and push the **contents** of this folder to the `main` branch root.
 2. In the repository: **Settings → Pages → Source: Deploy from a branch → `main` / root**. The `CNAME` file sets the custom domain to `invincible0918.com`.
 3. In Alibaba Cloud DNS (云解析 DNS) for `invincible0918.com`, add:
